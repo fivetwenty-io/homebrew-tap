@@ -8,25 +8,25 @@ cask "graft" do
     end
   end
 
-  version "1.49.1"
+  version "1.49.2"
 
   on_macos do
     on_arm do
-      sha256 "8686d04aad36d9fcfdf222a4c3ab1d79e969ae5d47bebfa595953153bbf59ab0"
+      sha256 "b27dd6226c63f83437398a81f6c4a55166895336d9c5536aff63a0985814ffa0"
       url "https://github.com/fivetwenty-io/graft/releases/download/v#{version}/graft_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "75f2237138eeaca82a73842d092e2f193f727531eb79e9684bfc4bfb5ab8dfc8"
+      sha256 "2fcc4f0188d785add412a15c629943b76d32a7f3617d58c8534d7c98186749bd"
       url "https://github.com/fivetwenty-io/graft/releases/download/v#{version}/graft_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "e9639d00c9de8819b2044b1252058a938074f46b8d121e681a592416aa32e5e6"
+      sha256 "8ce51284cce6643ca4a76bacca4d380e7c50f44fb3cc9b33b2f046687b4cb4d6"
       url "https://github.com/fivetwenty-io/graft/releases/download/v#{version}/graft_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "a3ab87a79b57e7fc43a7e6ae84d4453545b61e38709e92fe7c342806daa5eb55"
+      sha256 "da075762550bb458af54c01e22c6b7d91a5c52d532d3f1deeccf91fa84b56923"
       url "https://github.com/fivetwenty-io/graft/releases/download/v#{version}/graft_#{version}_linux_amd64.tar.gz"
     end
   end
