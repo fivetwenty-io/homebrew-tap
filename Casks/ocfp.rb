@@ -8,25 +8,25 @@ cask "ocfp" do
     end
   end
 
-  version "0.8.1"
+  version "0.8.2"
 
   on_macos do
     on_arm do
-      sha256 "cb924a897ba01c57d3206f3bbe42a1d3b181364933f39fd6142fe3b7e819edd2"
+      sha256 "4e6688d772ccae20d553e2bd008991d6dcae698bbfc1658fddd50aa448e0e6dc"
       url "https://github.com/fivetwenty-io/ocfp-cli/releases/download/v#{version}/ocfp_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "0a8fd16f8ef2ac49c877cf0be2ed11e82c5f41dfd64fbd9f115a3c0511149325"
+      sha256 "df4b524c8e591c8fe4f6b72fd0e2c652ff1e1b755274db3fb0c5b916a13ba6b0"
       url "https://github.com/fivetwenty-io/ocfp-cli/releases/download/v#{version}/ocfp_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "34ecb016a14670c18f880a7b6723542130ae2a0b5b2cda2e8be1bb85620d4a70"
+      sha256 "f70acf1642380477375afbdd1cfd9bc848b3d854300ab3246c48d237ffb66c4e"
       url "https://github.com/fivetwenty-io/ocfp-cli/releases/download/v#{version}/ocfp_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "fa4bc7307a93abdbdd12b06bfcc7c4a98cd2d34c222d12e6bd399b31f317322b"
+      sha256 "a659559fa1d787ffee6c9834cccedcd04f9710557cdf1a68509c9056b7c0b098"
       url "https://github.com/fivetwenty-io/ocfp-cli/releases/download/v#{version}/ocfp_#{version}_linux_amd64.tar.gz"
     end
   end
